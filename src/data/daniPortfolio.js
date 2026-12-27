@@ -51,6 +51,36 @@ export const DANI_PROJECTS = [
   },
   {
     id: 3,
+    Title: "Rafflesia.sg Feed Grid Showcase",
+    Description:
+      "Pengembangan konsistensi grid Instagram Rafflesia.sg dengan perpaduan warna yang rapi, pengelompokan topik edukasi umrah, dan call-to-action yang jelas pada setiap unggahan.",
+    Img: "/portfolio/rafflesia-feed-2.png",
+    Link: "https://drive.google.com/drive/folders/1dk4bxZauDmagmCEZ_0cQHfRD7xjq-BEZ",
+    Github: "Private",
+    TechStack: ["Grid Direction", "Social Branding", "Content System"],
+    Features: [
+      "Perencanaan komposisi grid Instagram 3 kolom",
+      "Penyeragaman tone warna untuk konten travel religi",
+      "Pemisahan visual antar seri edukasi dan promosi",
+    ],
+  },
+  {
+    id: 4,
+    Title: "Rafflesia.sg Fiqih Umrah Post",
+    Description:
+      "Desain poster edukasi fiqih mengenai hukum ibadah umrah dengan susunan teks yang ringkas, mudah dipindai, dan nyaman dibaca di perangkat mobile.",
+    Img: "/portfolio/rafflesia-hukum-umrah.jpg",
+    Link: "https://drive.google.com/drive/folders/1dk4bxZauDmagmCEZ_0cQHfRD7xjq-BEZ",
+    Github: "Private",
+    TechStack: ["Educational Post", "Typography", "Instagram"],
+    Features: [
+      "Pengolahan konten teks panjang menjadi visual ringkas",
+      "Kontras warna terjaga untuk keterbacaan cepat",
+      "Siap digunakan sebagai slide carousel maupun post tunggal",
+    ],
+  },
+  {
+    id: 5,
     Title: "Sahabat Iman Peduli Campaigns",
     Description:
       "Rangkaian materi visual kampanye sosial dan kemanusiaan untuk Sahabat Iman Peduli, dirancang untuk menyampaikan pesan kepedulian secara jelas, empatik, dan mudah dibagikan melalui kanal digital.",
@@ -65,25 +95,85 @@ export const DANI_PROJECTS = [
     ],
   },
   {
-    id: 4,
-    Title: "SMC National Days & Events",
+    id: 6,
+    Title: "Sahabat Iman Peduli Poster Series",
     Description:
-      "Desain peringatan hari besar nasional (Hari Pahlawan 2025, Hari Santri Nasional 2025), poster Safari Dakwah Surabaya 2025, serta spanduk acara untuk Sahabat Muslim Charity.",
-    Img: "/portfolio/smc-hari-santri.png",
-    Link: "https://drive.google.com/drive/folders/17_fJbPWSgoR8z6N9yCISqaQhXjUrUZzo",
+      "Variasi poster publikasi program sosial Sahabat Iman Peduli untuk menjaga konsistensi komunikasi visual di WhatsApp broadcast dan Instagram.",
+    Img: "/portfolio/sip-campaign-2.jpg",
+    Link: "https://drive.google.com/drive/folders/1lMXjmQNYuC4G20bJN8Do2Y2SgjE56qkF",
     Github: "Private",
-    TechStack: ["Event Poster", "Print Banner", "Social Campaign"],
+    TechStack: ["Digital Poster", "Fundraising", "Visual Identity"],
     Features: [
-      "Visual peringatan Hari Pahlawan dan Hari Santri Nasional 2025",
-      "Materi promosi rangkaian Safari Dakwah Surabaya 2025",
-      "Layout spanduk siap cetak resolusi tinggi",
+      "Tata letak pesan utama dan ajakan aksi yang fokus",
+      "Rasio visual optimal untuk distribusi pesan instan",
+      "Serasi dengan seri kampanye kemanusiaan lainnya",
     ],
   },
   {
-    id: 5,
-    Title: "USWATI Da'wah Visual Series",
+    id: 7,
+    Title: "Sahabat Iman Peduli Social Visual",
     Description:
-      "Poster program kajian dan pengenalan konten dakwah untuk USWATI, termasuk materi publikasi kajian bersama Syekh Muhammad Jaber dengan penekanan pada keterbacaan jadwal dan ajakan hadir.",
+      "Materi grafis lanjutan untuk program donasi dan dokumentasi kepedulian Sahabat Iman Peduli dengan komposisi foto yang kuat.",
+    Img: "/portfolio/sip-campaign-3.jpg",
+    Link: "https://drive.google.com/drive/folders/1lMXjmQNYuC4G20bJN8Do2Y2SgjE56qkF",
+    Github: "Private",
+    TechStack: ["Social Media", "Photo Composition", "NGO Design"],
+    Features: [
+      "Pemanfaatan fotografi dokumenter sebagai titik fokus",
+      "Tipografi judul yang tegas dan mudah terbaca",
+      "Konsisten dengan pedoman visual lembaga",
+    ],
+  },
+  {
+    id: 8,
+    Title: "SMC Hari Santri Nasional 2025",
+    Description:
+      "Poster peringatan Hari Santri Nasional 2025 untuk Sahabat Muslim Charity dengan nuansa warna tematik dan penataan elemen grafis yang seimbang.",
+    Img: "/portfolio/smc-hari-santri.png",
+    Link: "https://drive.google.com/drive/folders/17_fJbPWSgoR8z6N9yCISqaQhXjUrUZzo",
+    Github: "Private",
+    TechStack: ["Greeting Poster", "Social Campaign", "SMC"],
+    Features: [
+      "Visual peringatan hari besar nasional 2025",
+      "Harmoni warna dan ornamen bernuansa islami modern",
+      "Resolusi tajam untuk feed dan distribusi cetak ringan",
+    ],
+  },
+  {
+    id: 9,
+    Title: "SMC Hari Pahlawan 2025",
+    Description:
+      "Desain visual peringatan Hari Pahlawan 2025 untuk Sahabat Muslim Charity yang memadukan karakter heroik, tipografi tegas, dan identitas brand lembaga.",
+    Img: "/portfolio/smc-hari-pahlawan.png",
+    Link: "https://drive.google.com/drive/folders/17_fJbPWSgoR8z6N9yCISqaQhXjUrUZzo",
+    Github: "Private",
+    TechStack: ["Campaign Visual", "Key Visual", "SMC"],
+    Features: [
+      "Konsep visual peringatan Hari Pahlawan Nasional 2025",
+      "Penempatan logo dan pesan utama yang proporsional",
+      "Siap tayang di berbagai kanal media sosial",
+    ],
+  },
+  {
+    id: 10,
+    Title: "SMC Spanduk Baitul Ma'mur",
+    Description:
+      "Perancangan spanduk acara untuk Masjid Baitul Ma'mur bersama Sahabat Muslim Charity dengan fokus keterbacaan jarak jauh dan komposisi informasi yang padat namun rapi.",
+    Img: "/portfolio/smc-spanduk-baitul-mamur.png",
+    Link: "https://drive.google.com/drive/folders/17_fJbPWSgoR8z6N9yCISqaQhXjUrUZzo",
+    Github: "Private",
+    TechStack: ["Print Banner", "Outdoor Media", "Layout"],
+    Features: [
+      "Ukuran teks dan kontras dioptimalkan untuk ruang luar",
+      "Pengelompokan detail waktu, tempat, dan penyelenggara",
+      "File produksi siap cetak",
+    ],
+  },
+  {
+    id: 11,
+    Title: "USWATI Kajian Syekh Muhammad Jaber",
+    Description:
+      "Poster publikasi kajian unggulan bersama Syekh Muhammad Jaber untuk USWATI dengan penekanan pada jadwal acara, kuota terbatas, dan kejelasan ajakan hadir.",
     Img: "/portfolio/uswati.jpg",
     Link: "https://drive.google.com/drive/folders/1JpSakmWEBLuCeNtbQg4t85FF0MNe2gYY",
     Github: "Private",
@@ -91,26 +181,56 @@ export const DANI_PROJECTS = [
     Features: [
       "Desain publikasi program kajian unggulan",
       "Penempatan detail jadwal, lokasi, dan CTA yang rapi",
-      "Seri teaser program dakwah berkala",
+      "Visual bersih untuk promosi cepat di media sosial",
     ],
   },
   {
-    id: 6,
-    Title: "YSAJ Safari Dakwah & Print",
+    id: 12,
+    Title: "USWATI Program Teaser Series",
     Description:
-      "Materi publikasi cetak skala besar dan poster kegiatan untuk Yayasan Sahabat Al-Jannah (YSAJ), meliputi Spanduk Masjid Amanah ukuran 150x250 cm, poster Masjid Al Fattah, dan Safari Dakwah Surabaya 2025.",
+      "Seri visual teaser pengumuman program dakwah USWATI untuk membangun antusiasme audiens menjelang peluncuran jadwal kajian berkala.",
+    Img: "/portfolio/uswati-dakwah-2.jpg",
+    Link: "https://drive.google.com/drive/folders/1JpSakmWEBLuCeNtbQg4t85FF0MNe2gYY",
+    Github: "Private",
+    TechStack: ["Teaser Content", "Brand Consistency", "Social Media"],
+    Features: [
+      "Visual pengantar program dakwah berkala",
+      "Skema warna dan font seragam dengan identitas USWATI",
+      "Mendorong audiens mengikuti akun untuk update jadwal",
+    ],
+  },
+  {
+    id: 13,
+    Title: "YSAJ Safari Dakwah Surabaya 2025",
+    Description:
+      "Poster utama rangkaian Safari Dakwah YSAJ Surabaya 2025 yang merangkum informasi jadwal dan lokasi kegiatan dalam satu visual yang terstruktur.",
     Img: "/portfolio/ysaj-safari.png",
     Link: "https://drive.google.com/drive/folders/1aF6nfrEU0Zx_wZHYp8bjgqKkYt4E2X_i",
     Github: "Private",
-    TechStack: ["Large Format Print", "Banner 150x250cm", "Event Branding"],
+    TechStack: ["Event Branding", "Tour Poster", "YSAJ"],
     Features: [
-      "Pengaturan bleed dan skala tajam untuk spanduk 150x250 cm",
-      "Visual acara Safari Dakwah Surabaya yang seragam",
-      "Siap cetak untuk kebutuhan outdoor dan indoor masjid",
+      "Penataan daftar jadwal multi-lokasi yang mudah dipindai",
+      "Identitas visual konsisten untuk promosi lintas masjid",
+      "Siap digunakan untuk cetak poster maupun publikasi digital",
     ],
   },
   {
-    id: 7,
+    id: 14,
+    Title: "YSAJ Masjid Al Fattah Visual",
+    Description:
+      "Desain materi publikasi kegiatan dan dokumentasi visual untuk agenda Masjid Al Fattah bersama YSAJ.",
+    Img: "/portfolio/ysaj-masjid-al-fattah.jpg",
+    Link: "https://drive.google.com/drive/folders/1aF6nfrEU0Zx_wZHYp8bjgqKkYt4E2X_i",
+    Github: "Private",
+    TechStack: ["Event Poster", "Print & Digital", "YSAJ"],
+    Features: [
+      "Visualisasi kegiatan dakwah berbasis komunitas masjid",
+      "Hierarki informasi waktu dan lokasi yang jelas",
+      "Gaya visual serasi dengan seri Safari Dakwah YSAJ",
+    ],
+  },
+  {
+    id: 15,
     Title: "Video Dokumenter (Trailer & Poster)",
     Description:
       "Paket visual promosi untuk produksi video dokumenter, mencakup thumbnail YouTube, cover Reels vertikal, poster vertikal, serta trailer video berdurasi pendek yang tersedia pada tautan Google Drive.",
@@ -129,13 +249,18 @@ export const DANI_PROJECTS = [
 export const DANI_CERTIFICATES = [
   {
     id: 1,
-    Img: "/portfolio/video-dokumenter-poster.jpg",
-    Title: "Documentary Poster Design",
+    Img: "/portfolio/video-dokumenter-yt.png",
+    Title: "YouTube Documentary Cover",
   },
   {
     id: 2,
-    Img: "/portfolio/video-dokumenter-yt.png",
-    Title: "YouTube Documentary Cover",
+    Img: "/portfolio/video-dokumenter-poster.jpg",
+    Title: "Documentary Vertical Poster",
+  },
+  {
+    id: 3,
+    Img: "/portfolio/video-reels-cover.png",
+    Title: "Documentary Reels Cover",
   },
 ];
 
