@@ -244,6 +244,141 @@ export const DANI_PROJECTS = [
       "Art direction konsisten antara poster dan cuplikan video",
     ],
   },
+  {
+    id: 16,
+    Title: "Cocombee Visual Content Series",
+    Description:
+      "Koleksi lanjutan materi visual media sosial Cocombee yang menekankan keselarasan warna, tipografi bersih, dan daya tarik feed.",
+    Img: "/portfolio/cocombee-feed-2.png",
+    Link: "https://drive.google.com/drive/folders/1wZeIxkUg8n6W8cLXNicb-6XTSFxye9vn",
+    Github: "Private",
+    TechStack: ["Social Media", "Visual Identity", "Cocombee"],
+    Features: [
+      "Tata letak konten feed yang konsisten dengan identitas brand",
+      "Optimasi hierarki teks untuk layar ponsel",
+      "Siap dijadwalkan sebagai konten berkala",
+    ],
+  },
+  {
+    id: 17,
+    Title: "Rafflesia.sg Instagram Series 1",
+    Description:
+      "Desain unggahan edukatif Instagram untuk Rafflesia.sg yang membahas panduan perjalanan ibadah umrah secara ringkas dan menarik.",
+    Img: "/portfolio/rafflesia-post-1.jpg",
+    Link: "https://drive.google.com/drive/folders/1dk4bxZauDmagmCEZ_0cQHfRD7xjq-BEZ",
+    Github: "Private",
+    TechStack: ["Instagram Post", "Travel Visual", "Rafflesia.sg"],
+    Features: [
+      "Visual persegi siap tayang untuk feed Instagram",
+      "Pesan informatif tersusun rapi dan mudah dibaca",
+      "Selaras dengan tone komunikasi brand Rafflesia.sg",
+    ],
+  },
+  {
+    id: 18,
+    Title: "Rafflesia.sg Instagram Series 2",
+    Description:
+      "Lanjutan seri konten edukasi dan promosi umrah Rafflesia.sg dengan perpaduan elemen fotografi dan tipografi modern.",
+    Img: "/portfolio/rafflesia-post-2.jpg",
+    Link: "https://drive.google.com/drive/folders/1dk4bxZauDmagmCEZ_0cQHfRD7xjq-BEZ",
+    Github: "Private",
+    TechStack: ["Editorial Post", "Photo Layout", "Rafflesia.sg"],
+    Features: [
+      "Komposisi foto bersih dengan penekanan pada pesan utama",
+      "Konsistensi warna dan gaya antar unggahan",
+      "Format adaptif untuk feed dan story repost",
+    ],
+  },
+  {
+    id: 19,
+    Title: "Rafflesia.sg Instagram Series 3",
+    Description:
+      "Materi konten grafis Instagram Rafflesia.sg yang memperkuat citra informatif dan terpercaya bagi jamaah umrah di Singapura.",
+    Img: "/portfolio/rafflesia-post-3.jpg",
+    Link: "https://drive.google.com/drive/folders/1dk4bxZauDmagmCEZ_0cQHfRD7xjq-BEZ",
+    Github: "Private",
+    TechStack: ["Social Branding", "Content Design", "Rafflesia.sg"],
+    Features: [
+      "Desain rapi dengan fokus keterbacaan cepat",
+      "Harmonisasi elemen visual dengan grid profil",
+      "Mendukung interaksi audiens pada kolom komentar",
+    ],
+  },
+  {
+    id: 20,
+    Title: "Rafflesia.sg Keutamaan Ibadah Post",
+    Description:
+      "Konten visual edukatif mengenai keutamaan ibadah haji dan umrah untuk membangun nilai tambah pada kanal media sosial Rafflesia.sg.",
+    Img: "/portfolio/rafflesia-ibadah.jpg",
+    Link: "https://drive.google.com/drive/folders/1dk4bxZauDmagmCEZ_0cQHfRD7xjq-BEZ",
+    Github: "Private",
+    TechStack: ["Educational Content", "Typography", "Rafflesia.sg"],
+    Features: [
+      "Ringkasan pesan religi dalam desain yang tenang dan bersih",
+      "Pemisahan judul dan isi yang jelas",
+      "Cocok untuk konten simpan dan bagikan di Instagram",
+    ],
+  },
+  {
+    id: 21,
+    Title: "Sahabat Iman Peduli Campaign 4",
+    Description:
+      "Materi publikasi kampanye kebaikan Sahabat Iman Peduli dengan desain siap sebar untuk mendukung program sosial dan donasi.",
+    Img: "/portfolio/sip-campaign-4.jpg",
+    Link: "https://drive.google.com/drive/folders/1lMXjmQNYuC4G20bJN8Do2Y2SgjE56qkF",
+    Github: "Private",
+    TechStack: ["Charity Poster", "Campaign Design", "SIP"],
+    Features: [
+      "Visual empatik untuk mendukung ajakan kepedulian",
+      "Kontras teks tinggi agar nyaman dibaca di mobile",
+      "Siap dibagikan melalui WhatsApp dan media sosial",
+    ],
+  },
+  {
+    id: 22,
+    Title: "SMC Safari Dakwah Surabaya 2025",
+    Description:
+      "Poster rangkaian Safari Dakwah YSAJ bersama Sahabat Muslim Charity di Surabaya dengan struktur informasi jadwal yang mudah diikuti.",
+    Img: "/portfolio/smc-safari-dakwah.png",
+    Link: "https://drive.google.com/drive/folders/17_fJbPWSgoR8z6N9yCISqaQhXjUrUZzo",
+    Github: "Private",
+    TechStack: ["Event Poster", "Schedule Layout", "SMC"],
+    Features: [
+      "Informasi jadwal multi-sesi tersusun sistematis",
+      "Identitas visual konsisten dengan kampanye utama SMC",
+      "Resolusi tajam untuk digital dan materi cetak",
+    ],
+  },
+  {
+    id: 23,
+    Title: "USWATI Program Dakwah Visual 3",
+    Description:
+      "Desain publikasi lanjutan program dakwah USWATI untuk memperkuat kehadiran brand dan mendorong partisipasi jamaah.",
+    Img: "/portfolio/uswati-dakwah-3.jpg",
+    Link: "https://drive.google.com/drive/folders/1JpSakmWEBLuCeNtbQg4t85FF0MNe2gYY",
+    Github: "Private",
+    TechStack: ["Program Announcement", "Social Media", "USWATI"],
+    Features: [
+      "Layout rapi dan konsisten dengan seri teaser USWATI",
+      "Fokus pada pesan pengantar program dakwah",
+      "Optimal untuk unggahan feed Instagram",
+    ],
+  },
+  {
+    id: 24,
+    Title: "USWATI Program Dakwah Visual 4",
+    Description:
+      "Penutup rangkaian visual teaser program dakwah USWATI yang menjaga ritme estetika dan konsistensi tipografi pada feed.",
+    Img: "/portfolio/uswati-dakwah-4.jpg",
+    Link: "https://drive.google.com/drive/folders/1JpSakmWEBLuCeNtbQg4t85FF0MNe2gYY",
+    Github: "Private",
+    TechStack: ["Feed Design", "Brand Consistency", "USWATI"],
+    Features: [
+      "Kesatuan gaya grafis lintas postingan",
+      "Tipografi mudah dibaca dalam ukuran thumbnail",
+      "Membangun kesinambungan kampanye dakwah digital",
+    ],
+  },
 ];
 
 export const DANI_CERTIFICATES = [
@@ -261,6 +396,11 @@ export const DANI_CERTIFICATES = [
     id: 3,
     Img: "/portfolio/video-reels-cover.png",
     Title: "Documentary Reels Cover",
+  },
+  {
+    id: 4,
+    Img: "/portfolio/video-bts-photo.jpg",
+    Title: "Documentary Behind the Scenes",
   },
 ];
 
