@@ -3,7 +3,7 @@ import { createClient } from '@supabase/supabase-js';
 import { MessageCircle, UserCircle2, Loader2, AlertCircle, Send, ImagePlus, X, Pin } from 'lucide-react';
 import AOS from "aos";
 import "aos/dist/aos.css";
-import { supabase } from '../supabase';
+import { supabase, isSupabaseConfigured } from '../supabase';
 
 
 const Comment = memo(({ comment, formatDate, index, isPinned = false }) => (
@@ -226,6 +226,26 @@ const CommentForm = memo(({ onSubmit, isSubmitting, error }) => {
 });
 
 const Komentar = () => {
+    if (!isSupabaseConfigured || !supabase) {
+        return (
+            <div className="w-full p-6 text-gray-300 space-y-3">
+                <div className="flex items-center gap-3 pb-4 border-b border-white/10">
+                    <div className="p-2 rounded-xl bg-indigo-500/20">
+                        <MessageCircle className="w-5 h-5 text-indigo-400" />
+                    </div>
+                    <h3 className="text-xl font-semibold text-white">Guestbook &amp; Feedback</h3>
+                </div>
+                <p className="text-sm text-gray-400 leading-relaxed">
+                    Comments are disabled in static preview mode. To enable live comments and the admin dashboard, set <code>VITE_SUPABASE_URL</code> and <code>VITE_SUPABASE_ANON_KEY</code> in your <code>.env</code> file.
+                </p>
+            </div>
+        );
+    }
+
+    return <KomentarSupabase />;
+};
+
+const KomentarSupabase = () => {
     const [comments, setComments] = useState([]);
     const [pinnedComment, setPinnedComment] = useState(null);
     const [isSubmitting, setIsSubmitting] = useState(false);

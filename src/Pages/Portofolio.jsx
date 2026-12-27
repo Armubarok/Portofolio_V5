@@ -1,6 +1,7 @@
 import React, { useEffect, useState, useCallback } from "react";
 
-import { supabase } from "../supabase"; 
+import { supabase, isSupabaseConfigured } from "../supabase";
+import { DANI_PROJECTS, DANI_CERTIFICATES, DESIGN_TOOLS } from "../data/daniPortfolio";
 
 import PropTypes from "prop-types";
 import SwipeableViews from "react-swipeable-views";
@@ -15,7 +16,7 @@ import TechStackIcon from "../components/TechStackIcon";
 import AOS from "aos";
 import "aos/dist/aos.css";
 import Certificate from "../components/Certificate";
-import { Code, Award, Boxes } from "lucide-react";
+import { Palette, Film, Layers } from "lucide-react";
 
 
 const ToggleButton = ({ onClick, isShowingMore }) => (
@@ -102,21 +103,8 @@ function a11yProps(index) {
   };
 }
 
-// techStacks tetap sama
-const techStacks = [
-  { icon: "html.svg", language: "HTML" },
-  { icon: "css.svg", language: "CSS" },
-  { icon: "javascript.svg", language: "JavaScript" },
-  { icon: "tailwind.svg", language: "Tailwind CSS" },
-  { icon: "reactjs.svg", language: "ReactJS" },
-  { icon: "vite.svg", language: "Vite" },
-  { icon: "nodejs.svg", language: "Node JS" },
-  { icon: "bootstrap.svg", language: "Bootstrap" },
-  { icon: "firebase.svg", language: "Firebase" },
-  { icon: "MUI.svg", language: "Material UI" },
-  { icon: "vercel.svg", language: "Vercel" },
-  { icon: "SweetAlert.svg", language: "SweetAlert2" },
-];
+// Designer tools & disciplines
+const techStacks = DESIGN_TOOLS;
 
 export default function FullWidthTabs() {
   const theme = useTheme();
@@ -136,48 +124,52 @@ export default function FullWidthTabs() {
 
 
   const fetchData = useCallback(async () => {
+    // Load curated local portfolio data first so the site works without Supabase
+    const applyLocalDefaults = () => {
+      setProjects(DANI_PROJECTS);
+      setCertificates(DANI_CERTIFICATES);
+      localStorage.setItem("projects", JSON.stringify(DANI_PROJECTS));
+      localStorage.setItem("certificates", JSON.stringify(DANI_CERTIFICATES));
+      window.dispatchEvent(new Event("portfolioDataUpdated"));
+    };
+
+    if (!isSupabaseConfigured || !supabase) {
+      applyLocalDefaults();
+      return;
+    }
+
     try {
-      // Mengambil data dari Supabase secara paralel
       const [projectsResponse, certificatesResponse] = await Promise.all([
         supabase.from("projects").select("*").order('id', { ascending: false }),
-        supabase.from("certificates").select("*").order('id', { ascending: false }), 
+        supabase.from("certificates").select("*").order('id', { ascending: false }),
       ]);
 
-      // Error handling untuk setiap request
       if (projectsResponse.error) throw projectsResponse.error;
       if (certificatesResponse.error) throw certificatesResponse.error;
 
-      // Supabase mengembalikan data dalam properti 'data'
-      const projectData = projectsResponse.data || [];
-      const certificateData = certificatesResponse.data || [];
+      const projectData = projectsResponse.data?.length ? projectsResponse.data : DANI_PROJECTS;
+      const certificateData = certificatesResponse.data?.length ? certificatesResponse.data : DANI_CERTIFICATES;
 
       setProjects(projectData);
       setCertificates(certificateData);
-
-      // Store in localStorage (fungsionalitas ini tetap dipertahankan)
       localStorage.setItem("projects", JSON.stringify(projectData));
       localStorage.setItem("certificates", JSON.stringify(certificateData));
-      
-      // Dispatch custom event to notify other components (like About)
       window.dispatchEvent(new Event("portfolioDataUpdated"));
     } catch (error) {
-      console.error("Error fetching data from Supabase:", error.message);
+      console.warn("Using local portfolio data:", error.message);
+      applyLocalDefaults();
     }
   }, []);
 
 
 
   useEffect(() => {
-    // Coba ambil dari localStorage dulu untuk laod lebih cepat
-    const cachedProjects = localStorage.getItem('projects');
-    const cachedCertificates = localStorage.getItem('certificates');
-
-    if (cachedProjects && cachedCertificates) {
-        setProjects(JSON.parse(cachedProjects));
-        setCertificates(JSON.parse(cachedCertificates));
-    }
-    
-    fetchData(); // Tetap panggil fetchData untuk sinkronisasi data terbaru
+    setProjects(DANI_PROJECTS);
+    setCertificates(DANI_CERTIFICATES);
+    localStorage.setItem("projects", JSON.stringify(DANI_PROJECTS));
+    localStorage.setItem("certificates", JSON.stringify(DANI_CERTIFICATES));
+    window.dispatchEvent(new Event("portfolioDataUpdated"));
+    fetchData();
   }, [fetchData]);
 
   const handleChange = (event, newValue) => {
@@ -212,8 +204,7 @@ export default function FullWidthTabs() {
           </span>
         </h2>
         <p className="text-slate-400 max-w-2xl mx-auto text-sm md:text-base mt-2">
-          Explore my journey through projects, certifications, and technical expertise. 
-          Each section represents a milestone in my continuous learning path.
+          Explore selected social media campaigns, print banners, event visuals, and documentary video projects by Dani Almustofa.
         </p>
       </div>
 
@@ -287,18 +278,18 @@ export default function FullWidthTabs() {
             }}
           >
             <Tab
-              icon={<Code className="mb-2 w-5 h-5 transition-all duration-300" />}
-              label="Projects"
+              icon={<Palette className="mb-2 w-5 h-5 transition-all duration-300" />}
+              label="Design Works"
               {...a11yProps(0)}
             />
             <Tab
-              icon={<Award className="mb-2 w-5 h-5 transition-all duration-300" />}
-              label="Certificates"
+              icon={<Film className="mb-2 w-5 h-5 transition-all duration-300" />}
+              label="Video Showcase"
               {...a11yProps(1)}
             />
             <Tab
-              icon={<Boxes className="mb-2 w-5 h-5 transition-all duration-300" />}
-              label="Tech Stack"
+              icon={<Layers className="mb-2 w-5 h-5 transition-all duration-300" />}
+              label="Tools & Skills"
               {...a11yProps(2)}
             />
           </Tabs>
@@ -364,15 +355,17 @@ export default function FullWidthTabs() {
           </TabPanel>
 
           <TabPanel value={value} index={2} dir={theme.direction}>
-            <div className="container mx-auto flex justify-center items-center overflow-hidden pb-[5%]">
-              <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 lg:gap-8 gap-5">
+            <div className="container mx-auto pb-[5%]">
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
                 {techStacks.map((stack, index) => (
                   <div
-                    key={index}
-                    data-aos={index % 3 === 0 ? "fade-up-right" : index % 3 === 1 ? "fade-up" : "fade-up-left"}
-                    data-aos-duration={index % 3 === 0 ? "1000" : index % 3 === 1 ? "1200" : "1000"}
+                    key={stack.label}
+                    data-aos="fade-up"
+                    data-aos-delay={(index % 6) * 50}
+                    className="rounded-xl bg-white/5 border border-white/10 hover:border-purple-500/40 p-5 transition-colors"
                   >
-                    <TechStackIcon TechStackIcon={stack.icon} Language={stack.language} />
+                    <p className="text-white font-semibold text-base">{stack.label}</p>
+                    <p className="text-slate-400 text-sm mt-1">{stack.category}</p>
                   </div>
                 ))}
               </div>

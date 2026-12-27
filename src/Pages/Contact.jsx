@@ -44,8 +44,8 @@ const ContactPage = () => {
     });
 
     try {
-      // Ganti dengan email Anda di FormSubmit
-      const formSubmitUrl = 'https://formsubmit.co/ekizulfarrachman@gmail.com';
+      // Ganti dengan email Dani Almustofa di FormSubmit bila ingin menerima pesan form secara langsung
+      const formSubmitUrl = 'https://formsubmit.co/your-email@example.com';
       
       // Siapkan data form untuk FormSubmit
       const submitData = new FormData();
